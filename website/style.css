@@ -1,0 +1,92 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f4f6f7;
+}
+
+header {
+  background: #27ae60;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header input {
+  padding: 8px;
+  width: 200px;
+  border-radius: 5px;
+  border: none;
+}
+
+.cart-btn {
+  background: white;
+  color: #27ae60;
+  padding: 8px 12px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  background: #2ecc71;
+}
+
+nav button {
+  padding: 8px 12px;
+  border: none;
+  cursor: pointer;
+  background: white;
+  border-radius: 5px;
+}
+
+main {
+  padding: 20px;
+}
+
+#productList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card button {
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 8px;
+  width: 100%;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.cart-item {
+  background: white;
+  margin: 10px 0;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 8px;
+}
+
+.clear {
+  background: red;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
